@@ -35,4 +35,4 @@ fnirs/raw/subject01.snirf
 
 # License
 
-MIT
+MIT License Copyright (c) 2026 Linqi727
