@@ -28,17 +28,9 @@ pip install numpy pandas matplotlib seaborn scipy scikit-learn mne mne-nirs
 
 # Project Structure
 .
-├── machine_learning.py      # The main script
-├── stus.csv                 # Metadata/Labels file (Must contain 'id', 'phase_num', 'req_control')
-├── fnirs/
-│   └── raw/
-│       ├── subject01.snirf  # Raw fNIRS data in SNIRF format
-│       ├── subject02.snirf
-│       └── ...
-└── derivatives_nested_cv/   # (Auto-generated) Output directory
-    ├── extracted_features.csv
-    ├── nested_cv_results.csv
-    └── figs/                # Generated plots
+machine_learning.py      # The main script
+stus.csv                 # Metadata/Labels file (Must contain 'id', 'phase_num', 'req_control')
+fnirs/raw/subject01.snirf
 
 
 # License
